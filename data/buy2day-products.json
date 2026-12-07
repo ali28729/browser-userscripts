@@ -347,10 +347,10 @@
     },
     {
       "id": 110639,
-      "name": "Hugo Boss Green EDT 75ml",
+      "name": "Hugo Boss Green EDT 125ml",
       "url": "https://buy2day.pk/product/hugo-boss-green-edt-75ml/",
-      "price": "₨ 12,500",
-      "inStock": false
+      "price": "₨ 15,500",
+      "inStock": true
     },
     {
       "id": 110365,
@@ -1050,7 +1050,7 @@
       "name": "Davidoff Cool Water Woman EDT 100ml",
       "url": "https://buy2day.pk/product/davidoff-cool-water-woman-edt-50ml/",
       "price": "₨ 12,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 105696,
@@ -1141,7 +1141,7 @@
       "name": "Philips Air Fryer NA110 Black",
       "url": "https://buy2day.pk/product/philips-air-fryer-na110-black/",
       "price": "₨ 26,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 105456,
@@ -1729,7 +1729,7 @@
       "name": "REMINGTON S8500 HAIR STRAIGHTENER SHINE THERAPY",
       "url": "https://buy2day.pk/product/remington-hair-straightener-s6500/",
       "price": "₨ 18,500",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 26004,
