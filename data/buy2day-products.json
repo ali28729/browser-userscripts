@@ -378,7 +378,7 @@
       "name": "West Point Air Fryer 3256",
       "url": "https://buy2day.pk/product/panasonic-water-dispenser-stainless-steel-hot-water-tank-hot-normal-and-cold-water-sdm-wd-3128tg/",
       "price": "₨ 24,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 110186,
@@ -1190,7 +1190,7 @@
       "name": "ELITE GARMENT STEAMER EGS-400 – RED",
       "url": "https://buy2day.pk/product/elite-garment-steamer-egs-400-red/",
       "price": "₨ 22,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 59609,
