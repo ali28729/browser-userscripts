@@ -329,7 +329,7 @@
       "name": "West Point Deluxe Dough Maker WF-3616",
       "url": "https://buy2day.pk/product/west-point-power-bank-wp2000/",
       "price": "₨ 23,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 110871,
@@ -942,9 +942,9 @@
     },
     {
       "id": 106816,
-      "name": "Haier Refrigerator HRF-538 IOT",
+      "name": "Haier Refrigerator HRF-538 IOT Grey / Black",
       "url": "https://buy2day.pk/product/haier-refrigerator-hrf-538-iot/",
-      "price": "₨ 149,500",
+      "price": "₨ 162,000",
       "inStock": true
     },
     {
@@ -2352,14 +2352,14 @@
       "name": "West Point Food Processor Kitchen Robot WF-8815",
       "url": "https://buy2day.pk/product/west-point-food-processor-kitchen-robot-wf-8815/",
       "price": "₨ 24,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 5096,
       "name": "West Point Concealed element, 1.7 Liter (Steel body) WF-6174",
       "url": "https://buy2day.pk/product/west-point-concealed-element-1-7-liter-steel-body-wf-6174/",
       "price": "₨ 11,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 5093,
@@ -2485,7 +2485,7 @@
       "name": "Alpina Single hot plate 1500W SF-6002",
       "url": "https://buy2day.pk/product/alpina-alpina-single-hot-plate-1500w-sf-6002/",
       "price": "₨ 16,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 4522,
