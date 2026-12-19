@@ -1,3 +1,3 @@
-# No New Buy2Day Products
+# 1 New Buy2Day Product
 
-Checked 389 eligible products in the shop.
+- [TCL LED 75 inch Model 75T6D](https://buy2day.pk/product/tcl-led-75-inch-model-75c645/) - ₨ 335,000 (in stock)

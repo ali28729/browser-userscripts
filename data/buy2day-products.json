@@ -1,6 +1,6 @@
 {
   "source": "https://buy2day.pk/shop/",
-  "total": 389,
+  "total": 390,
   "products": [
     {
       "id": 115282,
@@ -2145,6 +2145,13 @@
       "inStock": true
     },
     {
+      "id": 8814,
+      "name": "TCL LED 75 inch Model 75T6D",
+      "url": "https://buy2day.pk/product/tcl-led-75-inch-model-75c645/",
+      "price": "₨ 335,000",
+      "inStock": true
+    },
+    {
       "id": 8627,
       "name": "TCL LED 32 inch Model 32S51K",
       "url": "https://buy2day.pk/product/haier-led-32-inch-model-32k66-smart/",
@@ -2520,7 +2527,7 @@
       "name": "Alpina Deep Fryer Double 3.5 Litre -SF-4008",
       "url": "https://buy2day.pk/product/alpina-alpina-deep-fryer-2-2-ltr-sf-4006/",
       "price": "₨ 32,500",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 4509,
