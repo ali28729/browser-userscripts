@@ -392,7 +392,7 @@
       "name": "Calvin Klein Eternity Men EDT 100ml",
       "url": "https://buy2day.pk/product/calvin-klein-eternity-men-edt-100ml/",
       "price": "₨ 16,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 110357,
@@ -1085,7 +1085,7 @@
       "name": "Davidoff Cool Water Woman EDT 100ml",
       "url": "https://buy2day.pk/product/davidoff-cool-water-woman-edt-50ml/",
       "price": "₨ 12,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 105696,
@@ -1225,7 +1225,7 @@
       "name": "ELITE GARMENT STEAMER EGS-400 – RED",
       "url": "https://buy2day.pk/product/elite-garment-steamer-egs-400-red/",
       "price": "₨ 22,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 59609,
@@ -2520,7 +2520,7 @@
       "name": "Alpina Alpina Travel Iron SF-1307",
       "url": "https://buy2day.pk/product/alpina-alpina-travel-iron-830watts-sf-1307/",
       "price": "₨ 12,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 4525,
