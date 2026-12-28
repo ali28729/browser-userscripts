@@ -1,6 +1,6 @@
 {
   "source": "https://buy2day.pk/shop/",
-  "total": 396,
+  "total": 336,
   "products": [
     {
       "id": 115664,
@@ -70,7 +70,7 @@
       "name": "Davidoff Cool Water Men EDT 125ml",
       "url": "https://buy2day.pk/product/davidoff-cool-water-men-edt-125ml/",
       "price": "₨ 12,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 114397,
@@ -105,7 +105,7 @@
       "name": "Dunhill London Desire RED EDT 100ml",
       "url": "https://buy2day.pk/product/dunhill-london-desire-red-edt-100ml-copy/",
       "price": "₨ 12,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 114239,
@@ -122,67 +122,11 @@
       "inStock": false
     },
     {
-      "id": 113525,
-      "name": "West Point Professional Handy Garment Steamer WF-1253",
-      "url": "https://buy2day.pk/product/west-point-professional-handy-garment-steamer-wf-1253/",
-      "price": "₨ 12,500",
-      "inStock": false
-    },
-    {
       "id": 113462,
       "name": "Kids Ben 10 Cartoon Bed Sheet Single bed",
       "url": "https://buy2day.pk/product/kids-ben-10-cartoon-bed-sheet-single-bed/",
       "price": "₨ 3,950",
       "inStock": true
-    },
-    {
-      "id": 113460,
-      "name": "Space Explorer Dog Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/space-explorer-dog-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": false
-    },
-    {
-      "id": 113457,
-      "name": "Snoopy Astronaut Outer Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/snoopy-astronaut-outer-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": true
-    },
-    {
-      "id": 113453,
-      "name": "Dinosaur Fossil Skeleton Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/dinosaur-fossil-skeleton-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": false
-    },
-    {
-      "id": 113450,
-      "name": "Paw Patrol Skye and Everest Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/paw-patrol-skye-and-everest-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": true
-    },
-    {
-      "id": 113447,
-      "name": "Ocean Life Coral Reef Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/ocean-life-coral-reef-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": false
-    },
-    {
-      "id": 113444,
-      "name": "Dinosaur Geometric Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/dinosaur-geometric-bed-sheet-single-bed-2/",
-      "price": "₨ 3,950",
-      "inStock": false
-    },
-    {
-      "id": 113440,
-      "name": "Tropical Jungle Safari Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/dinosaur-geometric-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": false
     },
     {
       "id": 113387,
@@ -210,7 +154,7 @@
       "name": "LOL Surprise princess Bed Sheet Single bed",
       "url": "https://buy2day.pk/product/lol-surprise-princess-bed-sheet-single-bed/",
       "price": "₨ 3,950",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 112703,
@@ -224,20 +168,6 @@
       "name": "West Point Deluxe Nutri Blast WF-449",
       "url": "https://buy2day.pk/product/professional-blender-and-grinder-wf-372/",
       "price": "₨ 23,000",
-      "inStock": false
-    },
-    {
-      "id": 112679,
-      "name": "ANEX Chopper AG-3054",
-      "url": "https://buy2day.pk/product/professional-kitchen-robot-5-in-1-wf-8819/",
-      "price": "₨ 22,500",
-      "inStock": false
-    },
-    {
-      "id": 112678,
-      "name": "West Point Stand Mixer WF-4626",
-      "url": "https://buy2day.pk/product/west-point-stand-mixer-wf-4626/",
-      "price": "₨ 29,500",
       "inStock": false
     },
     {
@@ -280,7 +210,7 @@
       "name": "Braun Food Processor FP3132",
       "url": "https://buy2day.pk/product/braun-food-processor-fp3132/",
       "price": "₨ 40,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 111998,
@@ -302,13 +232,6 @@
       "url": "https://buy2day.pk/product/zujaja-online-only-2/",
       "price": "₨ 0",
       "inStock": true
-    },
-    {
-      "id": 111867,
-      "name": "West Point Coffee Maker (New Model)  Expresso WF-2024",
-      "url": "https://buy2day.pk/product/west-point-coffee-maker-new-model-wf-2024-2/",
-      "price": "₨ 23,500",
-      "inStock": false
     },
     {
       "id": 111699,
@@ -339,20 +262,6 @@
       "inStock": false
     },
     {
-      "id": 111304,
-      "name": "Elizabeth Arden Red Door EDT, 100ml",
-      "url": "https://buy2day.pk/product/elizabeth-arden-red-door-edt-100ml/",
-      "price": "₨ 12,000",
-      "inStock": false
-    },
-    {
-      "id": 111162,
-      "name": "West Point Deluxe Bath Scale WF-8605/8607",
-      "url": "https://buy2day.pk/product/west-point-ear-phone-3-5mm-wp-421/",
-      "price": "₨ 6,000",
-      "inStock": false
-    },
-    {
       "id": 111158,
       "name": "West Point Deluxe Dough Maker WF-3616",
       "url": "https://buy2day.pk/product/west-point-power-bank-wp2000/",
@@ -367,32 +276,25 @@
       "inStock": true
     },
     {
-      "id": 110702,
-      "name": "Black & Decker Sandwich Grill  + Waffle G2",
-      "url": "https://buy2day.pk/product/black-decker-sandwich-grill-waffle-g2/",
-      "price": "₨ 16,000",
-      "inStock": false
-    },
-    {
       "id": 110639,
       "name": "Hugo Boss Green EDT 125ml",
       "url": "https://buy2day.pk/product/hugo-boss-green-edt-75ml/",
       "price": "₨ 15,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 110365,
       "name": "Elizabeth Arden 5th Avenue EDT 125ml",
       "url": "https://buy2day.pk/product/elizabeth-arden-5th-avenue-edt-125ml/",
       "price": "₨ 13,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 110363,
       "name": "Calvin Klein Eternity Men EDT 100ml",
       "url": "https://buy2day.pk/product/calvin-klein-eternity-men-edt-100ml/",
       "price": "₨ 16,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 110357,
@@ -409,31 +311,10 @@
       "inStock": true
     },
     {
-      "id": 110186,
-      "name": "West Point Deluxe Bottle Warmer WF-209",
-      "url": "https://buy2day.pk/product/westpoint-instant-gas-water-heater-wf-0620/",
-      "price": "₨ 7,500",
-      "inStock": false
-    },
-    {
-      "id": 110184,
-      "name": "West Point  Kitchen Chef WF-5806",
-      "url": "https://buy2day.pk/product/west-point-deluxe-kitchen-robot-slicer-shredder-chopper-wf-500/",
-      "price": "₨ 23,800",
-      "inStock": false
-    },
-    {
       "id": 110166,
       "name": "Panasonic Drum Vacume Cleaner MCYL620",
       "url": "https://buy2day.pk/product/panasonic-drum-vacume-cleaner-mcyl620-2/",
       "price": "₨ 46,000",
-      "inStock": false
-    },
-    {
-      "id": 110162,
-      "name": "West Point Deluxe Bottle Sterilizer WF-329",
-      "url": "https://buy2day.pk/product/west-point-halogen-deluxe-room-heater-1200w-wf-5308/",
-      "price": "₨ 10,500",
       "inStock": false
     },
     {
@@ -456,13 +337,6 @@
       "url": "https://buy2day.pk/product/harry-porter-carton-sheet-single-bed-assorted-design/",
       "price": "₨ 3,950",
       "inStock": true
-    },
-    {
-      "id": 109614,
-      "name": "Professional Ceramic Cooker WF-291",
-      "url": "https://buy2day.pk/product/west-point-double-hot-plate-wf-262/",
-      "price": "₨ 19,000",
-      "inStock": false
     },
     {
       "id": 109609,
@@ -553,14 +427,7 @@
       "name": "Philips Kettle HD9316",
       "url": "https://buy2day.pk/product/philips-kettle-hd9318/",
       "price": "₨ 17,000",
-      "inStock": false
-    },
-    {
-      "id": 108817,
-      "name": "Philips Kettle HD9352",
-      "url": "https://buy2day.pk/product/philips-kettle-hd9352/",
-      "price": "₨ 18,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 108816,
@@ -623,7 +490,7 @@
       "name": "Philips Blender Grinder HR2222",
       "url": "https://buy2day.pk/product/philips-blender-grinder-hr2222-2/",
       "price": "₨ 26,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 108770,
@@ -637,7 +504,7 @@
       "name": "Philips 2000 Series Airfryer 2000 series 6.2L NA230/00",
       "url": "https://buy2day.pk/product/philips-2000-series-airfryer-2000-series-6-2l-na230-00/",
       "price": "₨ 60,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 108758,
@@ -857,18 +724,11 @@
       "inStock": true
     },
     {
-      "id": 108181,
-      "name": "Philips Blender Grinder HR2221",
-      "url": "https://buy2day.pk/product/philips-blender-grinder-hr2221/",
-      "price": "₨ 22,500",
-      "inStock": false
-    },
-    {
       "id": 107952,
       "name": "Calvin Klein Eternity Women EDT 100ml",
       "url": "https://buy2day.pk/product/calvin-klein-eternity-edt-30ml/",
       "price": "₨ 15,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 107929,
@@ -896,14 +756,7 @@
       "name": "Panasonic Light Weight  Dry Iron NI-313 EWT",
       "url": "https://buy2day.pk/product/panasonic-light-weight-dry-iron-ni-313-ewt/",
       "price": "₨ 10,500",
-      "inStock": false
-    },
-    {
-      "id": 107263,
-      "name": "Black + Decker Electric Kettle JC-250",
-      "url": "https://buy2day.pk/product/black-decker-electric-kettle-jc-250/",
-      "price": "₨ 13,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 107260,
@@ -1085,7 +938,7 @@
       "name": "Davidoff Cool Water Woman EDT 100ml",
       "url": "https://buy2day.pk/product/davidoff-cool-water-woman-edt-50ml/",
       "price": "₨ 12,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 105696,
@@ -1124,31 +977,10 @@
     },
     {
       "id": 105677,
-      "name": "Calvin Klein Obsession For Man EDT 100ml",
+      "name": "Calvin Klein Obsession For Man EDT 125ml",
       "url": "https://buy2day.pk/product/calvin-klein-obsession-for-man-edt-100ml/",
-      "price": "₨ 13,000",
-      "inStock": false
-    },
-    {
-      "id": 105652,
-      "name": "West Point Dry and Wet Grinder WF-9228",
-      "url": "https://buy2day.pk/product/hand-mixer-with-stand-bowl-wf-9504/",
-      "price": "₨ 10,200",
-      "inStock": false
-    },
-    {
-      "id": 105586,
-      "name": "Planet Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/space-dog-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": false
-    },
-    {
-      "id": 105583,
-      "name": "Paw Patrol Bed Sheet Single bed",
-      "url": "https://buy2day.pk/product/paw-patrol-bed-sheet-single-bed/",
-      "price": "₨ 3,950",
-      "inStock": false
+      "price": "₨ 14,000",
+      "inStock": true
     },
     {
       "id": 105581,
@@ -1169,7 +1001,7 @@
       "name": "Base Ball Sheet Single bed – Assorted Design",
       "url": "https://buy2day.pk/product/pac-man-bed-sheet-single-bed-assorted-design/",
       "price": "₨ 3,950",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 105458,
@@ -1232,7 +1064,7 @@
       "name": "ELITE AIR FRYER EAF-001",
       "url": "https://buy2day.pk/product/elite-air-fryer-eaf-001/",
       "price": "₨ 46,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 59506,
@@ -1431,27 +1263,6 @@
       "inStock": false
     },
     {
-      "id": 58769,
-      "name": "West Point Vacuum Cleaner WF-102",
-      "url": "https://buy2day.pk/product/west-point-vacuum-cleaner-wf-102/",
-      "price": "₨ 35,000",
-      "inStock": false
-    },
-    {
-      "id": 58767,
-      "name": "West Point Vacuum Cleaner WF-960",
-      "url": "https://buy2day.pk/product/west-point-vacuum-cleaner-wf-960/",
-      "price": "₨ 36,000",
-      "inStock": false
-    },
-    {
-      "id": 58735,
-      "name": "West Point Espresso Coffee Maker WF-2025",
-      "url": "https://buy2day.pk/product/west-point-espresso-coffee-maker-wf-2024/",
-      "price": "₨ 50,000",
-      "inStock": false
-    },
-    {
       "id": 58667,
       "name": "Braun Silk’Epil Soft Perfection Epilator, 3170",
       "url": "https://buy2day.pk/product/braun-silkepil-soft-perfection-epilator-3170/",
@@ -1529,13 +1340,6 @@
       "inStock": true
     },
     {
-      "id": 34330,
-      "name": "Kenwood Food Processor FDP65",
-      "url": "https://buy2day.pk/product/kenwood-food-processor-fdp-65-750/",
-      "price": "₨ 58,000",
-      "inStock": false
-    },
-    {
       "id": 34305,
       "name": "Dawlance Room Refrigerator 9101",
       "url": "https://buy2day.pk/product/dawlance-room-refrigerator-9101/",
@@ -1575,7 +1379,7 @@
       "name": "Panasonic Hand Blender Set MX SS40",
       "url": "https://buy2day.pk/product/braun-hand-blender-set-mq7075/",
       "price": "₨ 28,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 28277,
@@ -1613,13 +1417,6 @@
       "inStock": false
     },
     {
-      "id": 27698,
-      "name": "Panasonic ER206 Bread & Hair Trimmer",
-      "url": "https://buy2day.pk/product/panasonic-er206-bread-hair-trimmer/",
-      "price": "₨ 12,500",
-      "inStock": false
-    },
-    {
       "id": 27566,
       "name": "Braun, MultiPractic 3 Chopper CH 3011 / 3012 /3013",
       "url": "https://buy2day.pk/product/braun-multipractic-3-chopper-ch-3011/",
@@ -1631,14 +1428,14 @@
       "name": "Braun Power Blender Grinder JB-0123",
       "url": "https://buy2day.pk/product/braun-power-blender-grinder-jb-0123/",
       "price": "₨ 22,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 27556,
       "name": "Braun MultiQuick  MQ500 (Metal Rod)",
       "url": "https://buy2day.pk/product/braun-multiquick-mq500-metal-rod/",
       "price": "₨ 18,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 27522,
@@ -1827,14 +1624,7 @@
       "name": "Braun Hand Blender Multiquick 3 MQ3000",
       "url": "https://buy2day.pk/product/braun-multiquick-5-hand-blender-mq3135-2/",
       "price": "₨ 12,500",
-      "inStock": false
-    },
-    {
-      "id": 25925,
-      "name": "Braun Electric Kettle WK1500",
-      "url": "https://buy2day.pk/product/braun-electric-kettle-wk1500/",
-      "price": "₨ 18,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 25910,
@@ -1848,13 +1638,6 @@
       "name": "Dawlance Water Dispenser Glass Door Cloud White 1051",
       "url": "https://buy2day.pk/product/dawlance-water-dispenser-glass-door-cloud-white-1051/",
       "price": "₨ 49,500",
-      "inStock": false
-    },
-    {
-      "id": 22577,
-      "name": "West Point Charging Cable – USB to Lightning-WP303",
-      "url": "https://buy2day.pk/product/west-point-charging-cable-wp303/",
-      "price": "₨ 800",
       "inStock": false
     },
     {
@@ -1911,21 +1694,14 @@
       "name": "Black & Decker Dome Electric Kettle DK 25",
       "url": "https://buy2day.pk/product/sinbo-electric-kettle-sk2399-b/",
       "price": "₨ 15,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 17138,
       "name": "Alpina Automatic Hand Dryer SF-5067",
       "url": "https://buy2day.pk/product/automatic-hand-dryer/",
       "price": "₨ 21,000",
-      "inStock": false
-    },
-    {
-      "id": 17134,
-      "name": "West Point Professional Slow Juicer WF-5165",
-      "url": "https://buy2day.pk/product/west-point-juicer-blender-grinder-wf-5021/",
-      "price": "₨ 30,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 17104,
@@ -1933,13 +1709,6 @@
       "url": "https://buy2day.pk/product/braun-electric-kettle-wk1101/",
       "price": "₨ 19,000",
       "inStock": true
-    },
-    {
-      "id": 17082,
-      "name": "Air Purifier AIRTOK",
-      "url": "https://buy2day.pk/product/west-point-air-purifier-wf-1101/",
-      "price": "₨ 53,000",
-      "inStock": false
     },
     {
       "id": 11609,
@@ -1961,13 +1730,6 @@
       "url": "https://buy2day.pk/product/philips-air-purifier-ac0820/",
       "price": "₨ 109,000",
       "inStock": true
-    },
-    {
-      "id": 11506,
-      "name": "Ballarini Roma Fry Pan 18 CM",
-      "url": "https://buy2day.pk/product/ballarini-roma-fry-pan-18-cm/",
-      "price": "₨ 3,500",
-      "inStock": false
     },
     {
       "id": 11486,
@@ -2026,13 +1788,6 @@
       "inStock": true
     },
     {
-      "id": 11237,
-      "name": "West Point Induction Cooker WF-143",
-      "url": "https://buy2day.pk/product/west-point-induction-cooker-wf-143-2/",
-      "price": "₨ 23,000",
-      "inStock": false
-    },
-    {
       "id": 10325,
       "name": "Haier Washing Machine Twin Tub HWM-120AS",
       "url": "https://buy2day.pk/product/haier-washing-machine-twin-tub-hwm-120as/",
@@ -2061,13 +1816,6 @@
       "inStock": true
     },
     {
-      "id": 10243,
-      "name": "Black + Decker Fan FW-1620/1610",
-      "url": "https://buy2day.pk/product/black-decker-fan-fw-1620/",
-      "price": "₨ 18,500",
-      "inStock": true
-    },
-    {
       "id": 10225,
       "name": "West Point Microwave Oven 20 Litre 823/822M",
       "url": "https://buy2day.pk/product/west-point-microwave-oven-20-litre-823m/",
@@ -2089,39 +1837,11 @@
       "inStock": false
     },
     {
-      "id": 10183,
-      "name": "Kenwood Hard Fruit Juicer JEM-01",
-      "url": "https://buy2day.pk/product/kenwood-hard-fruit-juicer-jem-01/",
-      "price": "₨ 21,500",
-      "inStock": false
-    },
-    {
       "id": 10178,
       "name": "Kenwood Electric Kettle ZJM-01",
       "url": "https://buy2day.pk/product/kenwood-blender-grinder-bl-335/",
       "price": "₨ 16,000",
-      "inStock": false
-    },
-    {
-      "id": 10176,
-      "name": "Kenwood Blender Grinder BLP-15",
-      "url": "https://buy2day.pk/product/kenwood-blender-grinder-blp-10/",
-      "price": "₨ 19,500",
-      "inStock": false
-    },
-    {
-      "id": 10169,
-      "name": "Kenwood Food Processor FDP-03",
-      "url": "https://buy2day.pk/product/kenwood-food-processor-fdp-03/",
-      "price": "₨ 28,500",
-      "inStock": false
-    },
-    {
-      "id": 10164,
-      "name": "Kenwood Food Processor FP-190",
-      "url": "https://buy2day.pk/product/kenwood-food-processor-fp-190/",
-      "price": "₨ 24,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 10159,
@@ -2219,13 +1939,6 @@
       "name": "Panasonic Electric Kettle K101",
       "url": "https://buy2day.pk/product/panasonic-electric-kettle-k101/",
       "price": "₨ 15,000",
-      "inStock": false
-    },
-    {
-      "id": 8616,
-      "name": "Panasonic Juicer MJ70",
-      "url": "https://buy2day.pk/product/panasonic-juicer-mj70/",
-      "price": "₨ 35,000",
       "inStock": true
     },
     {
@@ -2268,28 +1981,7 @@
       "name": "Remington Hair Dryer D3010",
       "url": "https://buy2day.pk/product/remington-hair-dryer-d3010/",
       "price": "₨ 12,000",
-      "inStock": false
-    },
-    {
-      "id": 8581,
-      "name": "Remington Hair Dryer D1500",
-      "url": "https://buy2day.pk/product/remington-hair-dryer-d1500/",
-      "price": "₨ 12,500",
-      "inStock": false
-    },
-    {
-      "id": 5222,
-      "name": "West Point Deluxe Sandwich Toaster WF-6696",
-      "url": "https://buy2day.pk/product/west-point-new-model-sandwich-maker-steel-body-wf-6697/",
-      "price": "₨ 14,000",
-      "inStock": false
-    },
-    {
-      "id": 5215,
-      "name": "West Point 4 Slice Toaster WF-2563",
-      "url": "https://buy2day.pk/product/west-point-slice-toaster-wf-2561/",
-      "price": "₨ 15,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 5212,
@@ -2297,20 +1989,6 @@
       "url": "https://buy2day.pk/product/west-point-4-slice-toaster-wf-2528/",
       "price": "₨ 8,950",
       "inStock": true
-    },
-    {
-      "id": 5207,
-      "name": "West Point Oven toaster WF-4800 (Only for Karachi Delivery)",
-      "url": "https://buy2day.pk/product/west-point-oven-toaster-kababrotisserie-and-fish-grill-wf-4500rkf/",
-      "price": "₨ 37,500",
-      "inStock": false
-    },
-    {
-      "id": 5189,
-      "name": "West Point Professional Kitchen Robot WF-506/503",
-      "url": "https://buy2day.pk/product/west-point-kitchen-rebort-1000ml-bowl-saftey-interlock-2-speed-wf-501/",
-      "price": "₨ 19,000",
-      "inStock": false
     },
     {
       "id": 5188,
@@ -2324,21 +2002,7 @@
       "name": "Black & Decker Sandwich Grill TS53",
       "url": "https://buy2day.pk/product/west-point-chopper-vegetable-cutters-wf-495/",
       "price": "₨ 12,500",
-      "inStock": false
-    },
-    {
-      "id": 5179,
-      "name": "West Point Hard fruit juicer WF-5160",
-      "url": "https://buy2day.pk/product/west-point-hard-fruit-juicer-wf-5020/",
-      "price": "₨ 15,700",
-      "inStock": false
-    },
-    {
-      "id": 5162,
-      "name": "West Point  Heavy Iron WF-84/86B/90B",
-      "url": "https://buy2day.pk/product/west-point-iron-wf-84-86b/",
-      "price": "₨ 8,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 5160,
@@ -2352,13 +2016,6 @@
       "name": "West Point Iron WF-635/635A",
       "url": "https://buy2day.pk/product/west-point-iron-wf-635-635a/",
       "price": "₨ 7,500",
-      "inStock": false
-    },
-    {
-      "id": 5148,
-      "name": "West Point Egg beater (Black color) WF-9804 /9801",
-      "url": "https://buy2day.pk/product/west-point-egg-beater-black-color-wf-9804/",
-      "price": "₨ 8,500",
       "inStock": false
     },
     {
@@ -2397,55 +2054,6 @@
       "inStock": true
     },
     {
-      "id": 5106,
-      "name": "West Point Food Processor Kitchen Robot WF-8815",
-      "url": "https://buy2day.pk/product/west-point-food-processor-kitchen-robot-wf-8815/",
-      "price": "₨ 24,000",
-      "inStock": false
-    },
-    {
-      "id": 5096,
-      "name": "West Point Concealed element, 1.7 Liter (Steel body) WF-6174",
-      "url": "https://buy2day.pk/product/west-point-concealed-element-1-7-liter-steel-body-wf-6174/",
-      "price": "₨ 11,000",
-      "inStock": false
-    },
-    {
-      "id": 5093,
-      "name": "West Point Electric Kettle WF-6171",
-      "url": "https://buy2day.pk/product/west-point-electric-kettle-wf-6171/",
-      "price": "₨ 9,500",
-      "inStock": false
-    },
-    {
-      "id": 5092,
-      "name": "West Point Electric Kettle WF-578/989",
-      "url": "https://buy2day.pk/product/west-point-electric-kettle-wf-578-989/",
-      "price": "₨ 8,800",
-      "inStock": false
-    },
-    {
-      "id": 5091,
-      "name": "West Point Concealed element, 1 Liter (Steel body) WF-410",
-      "url": "https://buy2day.pk/product/west-point-concealed-element-1-liter-steel-body-wf-410/",
-      "price": "₨ 7,000",
-      "inStock": false
-    },
-    {
-      "id": 5077,
-      "name": "West Point Professional Handy Garment Steamer WF-1353",
-      "url": "https://buy2day.pk/product/west-point-chopper-wf-1044-1046/",
-      "price": "₨ 12,500",
-      "inStock": false
-    },
-    {
-      "id": 4894,
-      "name": "Braun MultiQuick 1 MQ 120 Pesto",
-      "url": "https://buy2day.pk/product/braun-multiquick-1-mq-120-pesto/",
-      "price": "₨ 19,000",
-      "inStock": false
-    },
-    {
       "id": 4893,
       "name": "Braun Citrus Juicer CJ3050",
       "url": "https://buy2day.pk/product/braun-multiquick-3-mq-3000-smoothie/",
@@ -2474,13 +2082,6 @@
       "inStock": true
     },
     {
-      "id": 4568,
-      "name": "Alpina Expresso Coffee Maker SF-2812",
-      "url": "https://buy2day.pk/product/alpina-alpina-coffee-maker-4-6-cups-1000w-sf-2800/",
-      "price": "₨ 59,000",
-      "inStock": false
-    },
-    {
       "id": 4566,
       "name": "Alpina Cordless Kettle 1.5L 1850 W SF-809",
       "url": "https://buy2day.pk/product/alpina-alpina-cordless-kettle-1-5l-1850-w-sf-809/",
@@ -2500,13 +2101,6 @@
       "url": "https://buy2day.pk/product/alpina-alpina-dry-iron-heavy-duty-1000-1200w-sf-2317/",
       "price": "₨ 11,500",
       "inStock": true
-    },
-    {
-      "id": 4533,
-      "name": "Alpina Alpina Full Function Steam Iron (Auto Shut-off) SF-1304",
-      "url": "https://buy2day.pk/product/alpina-alpina-full-function-steam-iron-auto-shut-off-sf-1304/",
-      "price": "₨ 12,500",
-      "inStock": false
     },
     {
       "id": 4532,
@@ -2534,7 +2128,7 @@
       "name": "Alpina Single hot plate 1500W SF-6002",
       "url": "https://buy2day.pk/product/alpina-alpina-single-hot-plate-1500w-sf-6002/",
       "price": "₨ 16,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 4522,
@@ -2569,7 +2163,7 @@
       "name": "Alpina Deep Fryer Double 3.5 Litre -SF-4008",
       "url": "https://buy2day.pk/product/alpina-alpina-deep-fryer-2-2-ltr-sf-4006/",
       "price": "₨ 32,500",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 4509,
@@ -2670,13 +2264,6 @@
       "inStock": true
     },
     {
-      "id": 3932,
-      "name": "Dingling Trimmer Model RF-607",
-      "url": "https://buy2day.pk/product/dingling-trimmer-model-rf-607/",
-      "price": "₨ 7,500",
-      "inStock": false
-    },
-    {
       "id": 1736,
       "name": "Philips InfraPhil Infrared lamp PR3110/00",
       "url": "https://buy2day.pk/product/philips-intricate-body-treatment-pr3110-00/",
@@ -2758,13 +2345,6 @@
       "name": "Philips Kettle HD9350",
       "url": "https://buy2day.pk/product/philips-kettle-hd9306-03/",
       "price": "₨ 18,000",
-      "inStock": true
-    },
-    {
-      "id": 1584,
-      "name": "Philips Hand Blender HR2534",
-      "url": "https://buy2day.pk/product/philips-hand-mixer-hr3705-20/",
-      "price": "₨ 18,500",
       "inStock": true
     },
     {
