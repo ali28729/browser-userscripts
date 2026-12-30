@@ -1,6 +1,6 @@
 {
   "source": "https://buy2day.pk/shop/",
-  "total": 336,
+  "total": 337,
   "products": [
     {
       "id": 115664,
@@ -763,7 +763,7 @@
       "name": "Panasonic Blender Grinder MG5321",
       "url": "https://buy2day.pk/product/black-decker-blender-grinder-bx430/",
       "price": "₨ 24,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 107255,
@@ -983,6 +983,13 @@
       "inStock": true
     },
     {
+      "id": 105652,
+      "name": "West Point Dry and Wet Grinder WF-9228",
+      "url": "https://buy2day.pk/product/hand-mixer-with-stand-bowl-wf-9504/",
+      "price": "₨ 10,800",
+      "inStock": true
+    },
+    {
       "id": 105581,
       "name": "London Underground Bed Sheet Single bed",
       "url": "https://buy2day.pk/product/dragon-ball-super-hero-bed-sheet-single-bed/",
@@ -1057,7 +1064,7 @@
       "name": "ELITE GARMENT STEAMER EGS-400 – RED",
       "url": "https://buy2day.pk/product/elite-garment-steamer-egs-400-red/",
       "price": "₨ 22,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 59609,
@@ -1435,7 +1442,7 @@
       "name": "Braun MultiQuick  MQ500 (Metal Rod)",
       "url": "https://buy2day.pk/product/braun-multiquick-mq500-metal-rod/",
       "price": "₨ 18,500",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 27522,
@@ -1953,7 +1960,7 @@
       "name": "Panasonic Juicer MJ DJ01",
       "url": "https://buy2day.pk/product/panasonic-juicer-mj-dj01/",
       "price": "₨ 43,000",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": 8612,
@@ -2275,7 +2282,7 @@
       "name": "Philips Nose trimmer NT3650",
       "url": "https://buy2day.pk/product/philips-nose-trimmer-nt1150-10/",
       "price": "₨ 7,500",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 1716,

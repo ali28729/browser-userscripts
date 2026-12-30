@@ -1,3 +1,3 @@
-# No New Buy2Day Products
+# 1 New Buy2Day Product
 
-Checked 336 eligible products in the shop.
+- [West Point Dry and Wet Grinder WF-9228](https://buy2day.pk/product/hand-mixer-with-stand-bowl-wf-9504/) - ₨ 10,800 (in stock)
