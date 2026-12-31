@@ -1,6 +1,6 @@
 {
   "source": "https://buy2day.pk/shop/",
-  "total": 337,
+  "total": 336,
   "products": [
     {
       "id": 115664,
@@ -154,7 +154,7 @@
       "name": "LOL Surprise princess Bed Sheet Single bed",
       "url": "https://buy2day.pk/product/lol-surprise-princess-bed-sheet-single-bed/",
       "price": "₨ 3,950",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 112703,
@@ -258,8 +258,8 @@
       "id": 111494,
       "name": "Dawlance 9149  E-Chrome – Non-Inverter",
       "url": "https://buy2day.pk/product/dawlance-9140-e-chrome-non-inverter/",
-      "price": "₨ 74,000",
-      "inStock": false
+      "price": "₨ 86,000",
+      "inStock": true
     },
     {
       "id": 111158,
@@ -511,7 +511,7 @@
       "name": "Philips 2000 Series Airfryer NA220",
       "url": "https://buy2day.pk/product/philips-2000-series-airfryer-na220-3/",
       "price": "₨ 50,000",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 108677,
@@ -1086,13 +1086,6 @@
       "url": "https://buy2day.pk/product/haier-microwave-oven-hmn-45200-esd/",
       "price": "₨ 50,000",
       "inStock": false
-    },
-    {
-      "id": 59351,
-      "name": "West Point Coffee Maker (New Model) WF-2023",
-      "url": "https://buy2day.pk/product/west-point-coffee-maker-new-model-wf-2024/",
-      "price": "₨ 15,500",
-      "inStock": true
     },
     {
       "id": 58855,
