@@ -1,6 +1,6 @@
 {
   "source": "https://buy2day.pk/shop/",
-  "total": 336,
+  "total": 337,
   "products": [
     {
       "id": 115664,
@@ -120,6 +120,13 @@
       "url": "https://buy2day.pk/product/dawlance-twin-tub-washing-machine-dw10600/",
       "price": "₨ 66,000",
       "inStock": false
+    },
+    {
+      "id": 113525,
+      "name": "West Point Professional Handy Garment Steamer WF-1253",
+      "url": "https://buy2day.pk/product/west-point-professional-handy-garment-steamer-wf-1253/",
+      "price": "₨ 12,500",
+      "inStock": true
     },
     {
       "id": 113462,
@@ -476,7 +483,7 @@
       "name": "Panasonic Juicer MJ SJ01",
       "url": "https://buy2day.pk/product/panasonic-juicer-dj01/",
       "price": "₨ 38,500",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 108784,
@@ -987,7 +994,7 @@
       "name": "West Point Dry and Wet Grinder WF-9228",
       "url": "https://buy2day.pk/product/hand-mixer-with-stand-bowl-wf-9504/",
       "price": "₨ 10,800",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": 105581,
